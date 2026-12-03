@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime secrets, keys, database, vault, and logs (NEVER commit keys or credentials)
+.env
+data/
+*.db
+*.sqlite
+*.pem
+*.key
+*.jsonl
+
+# Evaluation outputs generated locally
+evidence/*.csv
+evidence/*.log
+!evidence/.gitkeep
